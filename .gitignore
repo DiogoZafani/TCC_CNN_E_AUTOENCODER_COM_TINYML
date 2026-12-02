@@ -1,0 +1,15 @@
+# Dados, credenciais e arquivos locais
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+secrets.h
+*.sqlite*
+*.db
+data/
+!notebooks_historicos/
+build/
+.DS_Store
+.ipynb_checkpoints/

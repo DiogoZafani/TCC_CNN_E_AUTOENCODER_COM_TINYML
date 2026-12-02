@@ -1,0 +1,11 @@
+kagglehub
+librosa
+matplotlib
+numpy
+pandas
+scikit-learn
+scipy
+tensorflow
+streamlit
+pyserial
+paho-mqtt
